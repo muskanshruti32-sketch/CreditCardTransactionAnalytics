@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Generated files (recreated by: python main.py)
+data/raw_transactions.csv
+data/clean_transactions.csv
+data/rejected_rows.csv
+outputs/*.csv
+outputs/*.md
+outputs/sql_results/
+# outputs/charts/ is committed so the README can show the images
